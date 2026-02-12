@@ -26,7 +26,3 @@ Suricata was configured to analyze network traffic, generate alerts for suspicio
 - Linux CLI
 
 ---
-
-
-sudo apt update
-sudo apt install suricata -y
